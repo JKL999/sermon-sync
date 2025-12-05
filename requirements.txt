@@ -1,0 +1,6 @@
+yt-dlp
+openai-whisper
+ffmpeg-python
+openai
+gradio>=4.0.0
+torch
